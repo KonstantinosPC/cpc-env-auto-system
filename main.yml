@@ -86,7 +86,7 @@
 
     # VERY IMPORTANT
     # Do not change the order of domserver and reverseproxy
-    - import_tasks: 'playbooks/domserver.yml'
+    - import_tasks: 'playbooks/syncthing-server.yml'
     - import_tasks: 'playbooks/reverseproxy.yml'
     - import_tasks: 'playbooks/devel_tools.yml'
     - import_tasks: 'playbooks/icpc.yml'

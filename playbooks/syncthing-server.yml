@@ -1,0 +1,13 @@
+---
+- name: Update apt packages
+  apt:
+    update_cache: yes
+
+- name: Install required packages
+  apt:
+    name:
+      - ca-certificates
+      - curl
+    state: present
+
+    

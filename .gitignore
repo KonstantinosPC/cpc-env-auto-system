@@ -1,3 +1,6 @@
 *.iso
 configs/ssh*
 group_vars/all
+files/.DS_Store
+files/scripts/.DS_Store
+.DS_Store
